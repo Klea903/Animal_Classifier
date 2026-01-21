@@ -1,0 +1,16 @@
+Test Accuracy: 0.8205
+Test Loss: 0.3866
+
+Confusion Matrix:
+[[887 113]
+ [246 754]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         Cat       0.78      0.89      0.83      1000
+         Dog       0.87      0.75      0.81      1000
+
+    accuracy                           0.82      2000
+   macro avg       0.83      0.82      0.82      2000
+weighted avg       0.83      0.82      0.82      2000
